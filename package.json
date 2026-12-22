@@ -1,0 +1,40 @@
+{
+  "name": "ksef-invoice-reader",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Read Polish KSeF e-invoices (XML, FA(3) and FA(2)): seller, buyer, line items, VAT summary, totals, KOD I link. No dependencies; browser and Node.js 18+.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "bin": {
+    "ksef-invoice-reader": "./bin/cli.js"
+  },
+  "files": [
+    "index.js",
+    "src/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "ksef",
+    "faktura",
+    "fa3",
+    "fa2",
+    "e-invoice",
+    "e-faktura",
+    "poland",
+    "xml",
+    "vat"
+  ],
+  "author": "emirdesing",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
