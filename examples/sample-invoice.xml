@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Faktura xmlns="http://crd.gov.pl/wzor/2025/06/25/13775/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>3</WariantFormularza>
+    <DataWytworzeniaFa>2026-03-16T09:15:00Z</DataWytworzeniaFa>
+    <SystemInfo>ksef-invoice-reader test generator (dane fikcyjne)</SystemInfo>
+  </Naglowek>
+  <Podmiot1>
+    <DaneIdentyfikacyjne>
+      <NIP>1234563218</NIP>
+      <Nazwa>Przykładowa Pracownia Sp. z o.o. (dane fikcyjne)</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres>
+      <KodKraju>PL</KodKraju>
+      <AdresL1>ul. Przykładowa 1</AdresL1>
+      <AdresL2>00-001 Miasto</AdresL2>
+    </Adres>
+    <DaneKontaktowe>
+      <Email>biuro@example.com</Email>
+    </DaneKontaktowe>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <NIP>1111111111</NIP>
+      <Nazwa>Firma Testowa S.A. (dane fikcyjne)</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres>
+      <KodKraju>PL</KodKraju>
+      <AdresL1>ul. Testowa 2</AdresL1>
+      <AdresL2>00-002 Miasto</AdresL2>
+    </Adres>
+    <NrKlienta>K/0001</NrKlienta>
+    <JST>2</JST>
+    <GV>2</GV>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>PLN</KodWaluty>
+    <P_1>2026-03-16</P_1>
+    <P_1M>Miasto</P_1M>
+    <P_2>FV/2026/03/0001</P_2>
+    <P_6>2026-03-16</P_6>
+    <P_13_1>1200.00</P_13_1>
+    <P_14_1>276.00</P_14_1>
+    <P_13_2>40.00</P_13_2>
+    <P_14_2>3.20</P_14_2>
+    <P_13_3>112.00</P_13_3>
+    <P_14_3>5.60</P_14_3>
+    <P_13_7>300.00</P_13_7>
+    <P_15>1936.80</P_15>
+    <Adnotacje>
+      <P_16>2</P_16>
+      <P_17>2</P_17>
+      <P_18>2</P_18>
+      <P_18A>1</P_18A>
+      <Zwolnienie>
+        <P_19>1</P_19>
+        <P_19A>art. 43 ust. 1 pkt 29 lit. b ustawy o VAT</P_19A>
+      </Zwolnienie>
+      <NoweSrodkiTransportu>
+        <P_22N>1</P_22N>
+      </NoweSrodkiTransportu>
+      <P_23>2</P_23>
+      <PMarzy>
+        <P_PMarzyN>1</P_PMarzyN>
+      </PMarzy>
+    </Adnotacje>
+    <RodzajFaktury>VAT</RodzajFaktury>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <P_7>Krzesło dębowe „Źdźbło”</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>2</P_8B>
+      <P_9A>450.00</P_9A>
+      <P_11>900.00</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>2</NrWierszaFa>
+      <P_7>Usługa montażu</P_7>
+      <P_8A>godz.</P_8A>
+      <P_8B>2.5</P_8B>
+      <P_9A>120.00</P_9A>
+      <P_11>300.00</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>3</NrWierszaFa>
+      <P_7>Transport</P_7>
+      <P_8A>usł.</P_8A>
+      <P_8B>1</P_8B>
+      <P_9A>40.00</P_9A>
+      <P_11>40.00</P_11>
+      <P_12>8</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>4</NrWierszaFa>
+      <P_7>Książka „Stolarstwo”</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>2</P_8B>
+      <P_9A>56.00</P_9A>
+      <P_11>112.00</P_11>
+      <P_12>5</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>5</NrWierszaFa>
+      <P_7>Szkolenie zawodowe</P_7>
+      <P_8A>usł.</P_8A>
+      <P_8B>1</P_8B>
+      <P_9A>300.00</P_9A>
+      <P_11>300.00</P_11>
+      <P_12>zw</P_12>
+    </FaWiersz>
+    <Platnosc>
+      <TerminPlatnosci>
+        <Termin>2026-03-30</Termin>
+      </TerminPlatnosci>
+      <FormaPlatnosci>6</FormaPlatnosci>
+      <RachunekBankowy>
+        <NrRB>00000000000000000000000000</NrRB>
+        <NazwaBanku>Bank Przykładowy (dane fikcyjne)</NazwaBanku>
+      </RachunekBankowy>
+    </Platnosc>
+  </Fa>
+  <Stopka>
+    <Informacje>
+      <StopkaFaktury>Dane na tej fakturze są fikcyjne i służą tylko do testów.</StopkaFaktury>
+    </Informacje>
+  </Stopka>
+</Faktura>
