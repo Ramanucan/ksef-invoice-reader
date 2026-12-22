@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Faktura xmlns="http://crd.gov.pl/wzor/2025/06/25/13775/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>3</WariantFormularza>
+    <DataWytworzeniaFa>2026-06-10T09:15:00Z</DataWytworzeniaFa>
+    <SystemInfo>ksef-invoice-reader test generator (dane fikcyjne)</SystemInfo>
+  </Naglowek>
+  <Podmiot1>
+    <DaneIdentyfikacyjne>
+      <NIP>1234563218</NIP>
+      <Nazwa>Przykładowa Pracownia Sp. z o.o. (dane fikcyjne)</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres>
+      <KodKraju>PL</KodKraju>
+      <AdresL1>ul. Przykładowa 1</AdresL1>
+      <AdresL2>00-001 Miasto</AdresL2>
+    </Adres>
+    <DaneKontaktowe>
+      <Email>biuro@example.com</Email>
+    </DaneKontaktowe>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <KodUE>DE</KodUE>
+      <NrVatUE>123456789</NrVatUE>
+      <Nazwa>Beispiel GmbH (fiktive Daten)</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres>
+      <KodKraju>DE</KodKraju>
+      <AdresL1>Beispielstraße 1</AdresL1>
+      <AdresL2>00000 Stadt</AdresL2>
+    </Adres>
+    <JST>2</JST>
+    <GV>2</GV>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>EUR</KodWaluty>
+    <P_1>2026-06-10</P_1>
+    <P_2>FV/EU/2026/06/0001</P_2>
+    <P_6>2026-06-10</P_6>
+    <P_13_1>100.00</P_13_1>
+    <P_14_1>23.00</P_14_1>
+    <P_14_1W>98.00</P_14_1W>
+    <P_13_6_2>1000.00</P_13_6_2>
+    <P_15>1123.00</P_15>
+    <KursWalutyZ>4.2609</KursWalutyZ>
+    <Adnotacje>
+      <P_16>2</P_16>
+      <P_17>2</P_17>
+      <P_18>2</P_18>
+      <P_18A>2</P_18A>
+      <Zwolnienie>
+        <P_19N>1</P_19N>
+      </Zwolnienie>
+      <NoweSrodkiTransportu>
+        <P_22N>1</P_22N>
+      </NoweSrodkiTransportu>
+      <P_23>2</P_23>
+      <PMarzy>
+        <P_PMarzyN>1</P_PMarzyN>
+      </PMarzy>
+    </Adnotacje>
+    <RodzajFaktury>VAT</RodzajFaktury>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <P_7>Wooden chair (krzesło)</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>10</P_8B>
+      <P_9A>100.00</P_9A>
+      <P_11>1000.00</P_11>
+      <P_12>0 WDT</P_12>
+      <KursWaluty>4.2609</KursWaluty>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>2</NrWierszaFa>
+      <P_7>Storage in Poland (magazynowanie)</P_7>
+      <P_8A>mies.</P_8A>
+      <P_8B>1</P_8B>
+      <P_9A>100.00</P_9A>
+      <P_11>100.00</P_11>
+      <P_12>23</P_12>
+      <KursWaluty>4.2609</KursWaluty>
+    </FaWiersz>
+  </Fa>
+  <Stopka>
+    <Informacje>
+      <StopkaFaktury>Dane na tej fakturze są fikcyjne i służą tylko do testów.</StopkaFaktury>
+    </Informacje>
+  </Stopka>
+</Faktura>

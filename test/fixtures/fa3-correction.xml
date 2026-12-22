@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Faktura xmlns="http://crd.gov.pl/wzor/2025/06/25/13775/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>3</WariantFormularza>
+    <DataWytworzeniaFa>2026-04-02T09:15:00Z</DataWytworzeniaFa>
+    <SystemInfo>ksef-invoice-reader test generator (dane fikcyjne)</SystemInfo>
+  </Naglowek>
+  <Podmiot1>
+    <DaneIdentyfikacyjne>
+      <NIP>1234563218</NIP>
+      <Nazwa>Przykładowa Pracownia Sp. z o.o. (dane fikcyjne)</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres>
+      <KodKraju>PL</KodKraju>
+      <AdresL1>ul. Przykładowa 1</AdresL1>
+      <AdresL2>00-001 Miasto</AdresL2>
+    </Adres>
+    <DaneKontaktowe>
+      <Email>biuro@example.com</Email>
+    </DaneKontaktowe>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <NIP>1111111111</NIP>
+      <Nazwa>Firma Testowa S.A. (dane fikcyjne)</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres>
+      <KodKraju>PL</KodKraju>
+      <AdresL1>ul. Testowa 2</AdresL1>
+      <AdresL2>00-002 Miasto</AdresL2>
+    </Adres>
+    <NrKlienta>K/0001</NrKlienta>
+    <JST>2</JST>
+    <GV>2</GV>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>PLN</KodWaluty>
+    <P_1>2026-04-02</P_1>
+    <P_2>FK/2026/04/0001</P_2>
+    <P_13_1>-450.00</P_13_1>
+    <P_14_1>-103.50</P_14_1>
+    <P_15>-553.50</P_15>
+    <Adnotacje>
+      <P_16>2</P_16>
+      <P_17>2</P_17>
+      <P_18>2</P_18>
+      <P_18A>2</P_18A>
+      <Zwolnienie>
+        <P_19N>1</P_19N>
+      </Zwolnienie>
+      <NoweSrodkiTransportu>
+        <P_22N>1</P_22N>
+      </NoweSrodkiTransportu>
+      <P_23>2</P_23>
+      <PMarzy>
+        <P_PMarzyN>1</P_PMarzyN>
+      </PMarzy>
+    </Adnotacje>
+    <RodzajFaktury>KOR</RodzajFaktury>
+    <PrzyczynaKorekty>Zwrot jednego krzesła</PrzyczynaKorekty>
+    <TypKorekty>2</TypKorekty>
+    <DaneFaKorygowanej>
+      <DataWystFaKorygowanej>2026-03-16</DataWystFaKorygowanej>
+      <NrFaKorygowanej>FV/2026/03/0001</NrFaKorygowanej>
+      <NrKSeF>1</NrKSeF>
+      <NrKSeFFaKorygowanej>1234563218-20260316-0A1B2C3D4E5F-E3</NrKSeFFaKorygowanej>
+    </DaneFaKorygowanej>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <P_7>Krzesło dębowe „Źdźbło”</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>2</P_8B>
+      <P_9A>450.00</P_9A>
+      <P_11>900.00</P_11>
+      <P_12>23</P_12>
+      <StanPrzed>1</StanPrzed>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>2</NrWierszaFa>
+      <P_7>Krzesło dębowe „Źdźbło”</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>1</P_8B>
+      <P_9A>450.00</P_9A>
+      <P_11>450.00</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+  </Fa>
+  <Stopka>
+    <Informacje>
+      <StopkaFaktury>Dane na tej fakturze są fikcyjne i służą tylko do testów.</StopkaFaktury>
+    </Informacje>
+  </Stopka>
+</Faktura>
